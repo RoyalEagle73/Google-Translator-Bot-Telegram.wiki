@@ -2,11 +2,11 @@
 # SCREENSHOTS FROM TELEGRAM MOBILE CLIENT
 # 1)
 
-![Screenshot_20190411-051031](https://user-images.githubusercontent.com/34307370/55921425-4ea74180-5c1a-11e9-9d8b-060b821a53af.png)
+![Screenshot_20190411-051024](https://user-images.githubusercontent.com/34307370/55921426-4ea74180-5c1a-11e9-9afe-4a9e085e182c.png)
 
 # 2)
 
-![Screenshot_20190411-051024](https://user-images.githubusercontent.com/34307370/55921426-4ea74180-5c1a-11e9-9afe-4a9e085e182c.png)
+![Screenshot_20190411-051031](https://user-images.githubusercontent.com/34307370/55921425-4ea74180-5c1a-11e9-9d8b-060b821a53af.png)
 
 # 3)
 
